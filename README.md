@@ -45,3 +45,7 @@ Later iterations (V2 and onward) are looking to employ AI accelerated MCU chips 
 ## Board Revisions
 
 This repository is intended to support multiple hardware revisions. Each revision may include different component choices, layouts, and design improvements.
+
+Bellbot V1 Board:
+<img width="998" height="957" alt="Screenshot 2026-05-17 180617" src="https://github.com/user-attachments/assets/cf2c2100-9de8-4ee4-83c9-c4bbdc316cfc" />
+
